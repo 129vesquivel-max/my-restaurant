@@ -1,0 +1,19 @@
+Body{
+    margin: 0;
+    background-color: #38b6ff;
+}
+#header{
+    background-color:#38b6ff;
+    text-align: center;
+    padding: 50px  20px;
+}
+.category{
+    padding:  50px 20px;
+}
+#hamburger{
+    background-color: #ff3131;
+}
+    
+#salads{
+    background-color: #ff3131;
+}
